@@ -1,6 +1,6 @@
 # Desarrollo de interfaces — Java
 
-Prácticas de Desarrollo de Interfaces en Java, realizadas por Ian Fuentes Bastida durante su formación en Desarrollo de Aplicaciones Multiplataforma. Incluye el ejercicio de agenda.
+Prácticas de Desarrollo de Interfaces en Java. Proyecto de Desarrollo de Aplicaciones Multiplataforma. Incluye el ejercicio de agenda.
 
 ## Tecnologías
 
@@ -10,6 +10,4 @@ Prácticas de Desarrollo de Interfaces en Java, realizadas por Ian Fuentes Basti
 
 - `Agenda/`: código del ejercicio de agenda.
 
-## Autor
 
-Ian Fuentes Bastida — [GitHub](https://github.com/ianfb37)
